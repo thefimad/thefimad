@@ -1,3 +1,3 @@
 ＞﹏＜
 
-# коль нам жить мало, до боев, до боев...
+# Kiedy mamy mało czasu na życie, musimy oddać swoje życie innym
